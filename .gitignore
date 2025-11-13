@@ -1,0 +1,31 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Logs
+*.log
+
+# Docker
+*.env
+**/docker-compose.override.yml
+
+# OS Files
+Thumbs.db
+.DS_Store
